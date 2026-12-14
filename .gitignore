@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.srt
+*.mp4
+*.avi
+.DS_Store
+.env
